@@ -38,7 +38,8 @@ Includes dorks for:
 ## 📦 Installation Process
 1. Create a folder called `google-dorks-recon`  
 2. Save the three files:  
-   - `manifest.json`  
+   - `manifest.json`
+   - `background.js`
    - `popup.html`  
    - `popup.js`  
 3. Open Chrome and go to `chrome://extensions/`  
