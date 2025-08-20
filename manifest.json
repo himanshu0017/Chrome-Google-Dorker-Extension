@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Google Dorks Recon Tool",
+  "version": "1.0",
+  "description": "Automated Google Dorks for reconnaissance and OSINT - opens multiple dorks for a target domain",
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Google Dorks Recon"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

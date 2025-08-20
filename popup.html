@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 350px;
+      padding: 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      margin: 0;
+    }
+    
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    
+    h1 {
+      font-size: 18px;
+      margin: 0 0 5px 0;
+      font-weight: 600;
+    }
+    
+    .subtitle {
+      font-size: 12px;
+      opacity: 0.9;
+      margin-bottom: 15px;
+    }
+    
+    .input-group {
+      margin-bottom: 15px;
+    }
+    
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      margin-bottom: 5px;
+      opacity: 0.9;
+    }
+    
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      box-sizing: border-box;
+      background: rgba(255, 255, 255, 0.9);
+      color: #333;
+    }
+    
+    input[type="text"]:focus {
+      outline: none;
+      background: white;
+      box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+    }
+    
+    .checkbox-group {
+      max-height: 200px;
+      overflow-y: auto;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 6px;
+      padding: 10px;
+      margin-bottom: 15px;
+    }
+    
+    .checkbox-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 12px;
+    }
+    
+    .checkbox-item:last-child {
+      margin-bottom: 0;
+    }
+    
+    input[type="checkbox"] {
+      margin-right: 8px;
+      transform: scale(0.9);
+    }
+    
+    .buttons {
+      display: flex;
+      gap: 10px;
+    }
+    
+    button {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    
+    .btn-primary {
+      background: #ff6b6b;
+      color: white;
+    }
+    
+    .btn-primary:hover {
+      background: #ff5252;
+      transform: translateY(-1px);
+    }
+    
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.2);
+      color: white;
+    }
+    
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+    
+    .controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+      font-size: 12px;
+    }
+    
+    .select-all {
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    
+    .select-all:hover {
+      color: white;
+    }
+    
+    .delay-control {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    
+    .delay-control input {
+      width: 40px;
+      padding: 3px;
+      text-align: center;
+      font-size: 11px;
+    }
+    
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    
+    ::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 3px;
+    }
+    
+    ::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.3);
+      border-radius: 3px;
+    }
+    
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(255, 255, 255, 0.5);
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🔍 Google Dorks Recon</h1>
+    <div class="subtitle">Automated OSINT & Reconnaissance Tool</div>
+  </div>
+  
+  <div class="input-group">
+    <label for="domain">Target Domain:</label>
+    <input type="text" id="domain" placeholder="example.com" />
+  </div>
+  
+  <div class="controls">
+    <span class="select-all" id="selectAll">Select All</span>
+    <div class="delay-control">
+      <span>Delay:</span>
+      <input type="number" id="delay" value="1" min="0" max="10" step="0.5">
+      <span>sec</span>
+    </div>
+  </div>
+  
+  <div class="checkbox-group" id="dorksList">
+    <!-- Dorks will be populated by JavaScript -->
+  </div>
+  
+  <div class="buttons">
+    <button class="btn-secondary" id="clearBtn">Clear</button>
+    <button class="btn-primary" id="executeBtn">Launch Dorks</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
